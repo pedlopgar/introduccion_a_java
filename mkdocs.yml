@@ -1,0 +1,41 @@
+site_name: Introducción a Java
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: blue grey
+    accent: amber
+  font:
+    text: Source Sans Pro
+    code: Source Code Pro
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.instant
+    - content.code.copy
+    - content.tabs.link
+    - toc.integrate
+    - search.highlight
+    - search.share
+    - search.suggest
+nav:
+- Inicio: index.md
+- Conceptos básicos:
+    - ¿Qué es Java?: que_es_java.md
+    - Instalar Java: instalar_java.md
+- Tipos de datos: tipos_de_datos.md
+- Operadores:
+    - Operadores aritmeticos: operadores_aritmeticos.md
+    - Operadores relacionales: operadores_relacionales.md 
+- Estructuras condicionales:
+    - If: estructura_if.md
+    - Else: estructura_else.md
+    - Switch: estructura_switch.md
+- Bucles:
+    - While: bucle_while.md
+    - Do While: bucle_dowhile.md
+    - For: bucle_for.md
+- Comentarios: comentarios.md
+- Buenas prácticas: buenas_practicas.md
+- Mi primer programa: primer_programa.md
